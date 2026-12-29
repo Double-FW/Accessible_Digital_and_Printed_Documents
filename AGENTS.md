@@ -350,3 +350,7 @@ Primary references:
 - [W3C PDF techniques](https://www.w3.org/WAI/WCAG22/Techniques/#pdf) and [PDF reading order](https://www.w3.org/WAI/WCAG22/Techniques/pdf/PDF3.html): implementation guidance, not a complete certification process.
 - [EPUB Accessibility 1.1](https://www.w3.org/TR/epub-a11y-11/): publication accessibility and discoverability requirements.
 - [RNIB large and giant print](https://www.rnib.org.uk/living-with-sight-loss/independent-living/leisure/reading-and-books/large-and-giant-print/): context for large-print options; no single size suits everyone.
+
+## Rule selection catalogue
+
+Use the [document accessibility rule descriptions](Document_Accessibility_Rule_Descriptions.md) as a navigation view; retrieve the complete main guide rule and applicable operational instructions. Preserve original scopes, evidence and reconstruction limits. Run `python scripts/render_document_rule_descriptions.py --check` to check source freshness. Do not treat this view as a new ingestion source.
