@@ -66,3 +66,7 @@ Gareth Ford Williams is a senior leader in accessibility and inclusive design an
 ## About Double FW Ltd
 
 Double FW Ltd is a UK accessibility and inclusive design consultancy. It helps organisations build accessibility into strategy, governance, brands, products, content and services. Its public repositories provide practical guidance for people and AI-assisted workflows.
+
+## Rule selection catalogue
+
+Use the [document accessibility rule descriptions](Document_Accessibility_Rule_Descriptions.md) to locate all 43 guide rules and their scope, obligation and evidence basis. This editorial view is not an independent source of requirements or an ingestion source.
